@@ -2,6 +2,8 @@
 
 A multi-page interactive data analytics dashboard built with **Streamlit**. Upload any CSV dataset and instantly get data previews, dynamic visualizations, and ML-powered predictions — no coding required.
 
+LIVE LINK : https://huggingface.co/spaces/RY894523/data-dashboard
+
 ---
 
 ## 🚀 Features
