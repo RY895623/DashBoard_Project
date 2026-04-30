@@ -25,8 +25,7 @@ dashboard_project/
 ├── requirements.txt        # Python dependencies
 │
 ├── pages/                  # Streamlit multi-page app pages
-├── data/                   # Raw and processed datasets
-│   └── data.csv            # Sample sales dataset (date, region, category, sales, profit)
+├── data.csv                # Sample sales dataset (date, region, category, sales, profit)      
 └── screenshots/            # App screenshots for documentation
 ```
 
